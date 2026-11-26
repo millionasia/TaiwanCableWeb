@@ -1,12 +1,17 @@
 <script setup>
-defineProps({
+const props = defineProps({
   ads: { type: Array, required: true }
 })
+
+const marqueeDuration = computed(() => `${Math.max(60, props.ads.length * 5)}s`)
 </script>
 
 <template>
   <aside class="mobile-ad-marquee overflow-hidden" aria-label="一般贊助會員跑馬">
-    <div class="mobile-ad-marquee-track flex w-max">
+    <div
+      class="mobile-ad-marquee-track flex w-max"
+      :style="{ '--mobile-marquee-duration': marqueeDuration }"
+    >
       <div
         v-for="group in 2"
         :key="group"

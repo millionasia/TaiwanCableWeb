@@ -55,7 +55,7 @@ watch(() => route.fullPath, () => {
         <div class="ml-auto flex items-center gap-3 md:gap-4">
           <span class="hidden md:inline">{{ contact.address }}</span>
           <a class="hidden md:inline" :href="`mailto:${contact.email}`">{{ contact.email }}</a>
-          <a :href="`tel:+${contact.phone.replace(/-/g, '')}`">{{ contact.phone }}</a>
+          <a class="hidden min-[360px]:inline" :href="`tel:+${contact.phone.replace(/-/g, '')}`">{{ contact.phone }}</a>
           <nav class="flex items-center gap-2 font-black text-white" aria-label="語系選擇">
             <NuxtLink :to="route.fullPath" class="inline-flex items-center gap-1.5" lang="zh-Hant" aria-current="page">
               <NavIcon name="globe" class="h-4 w-4" />
@@ -69,20 +69,20 @@ watch(() => route.fullPath, () => {
     </div>
 
     <div class="bg-white">
-      <div class="container-page flex min-h-[68px] flex-wrap items-center gap-x-4 py-2 xl:grid xl:min-h-[96px] xl:grid-cols-[minmax(0,1.1fr)_minmax(0,.9fr)]">
+      <div class="container-page flex min-h-[76px] flex-wrap items-center gap-x-4 py-2 xl:grid xl:min-h-[96px] xl:grid-cols-[minmax(0,1.2fr)_minmax(0,.8fr)]">
         <NuxtLink
           to="/"
-          class="flex min-w-0 flex-1 items-center gap-2 sm:gap-3 lg:gap-4"
+          class="flex w-full min-w-0 flex-1 items-center gap-2 sm:gap-3 lg:gap-4"
           aria-label="臺灣區電線電纜工業同業公會首頁"
         >
           <img
             :src="brand.logo"
             :alt="brand.name"
-            class="h-10 w-10 shrink-0 object-contain sm:h-12 sm:w-12 xl:h-16 xl:w-16"
+            class="h-11 w-11 shrink-0 object-contain sm:h-12 sm:w-12 xl:h-16 xl:w-16"
           >
-          <span class="grid min-w-0 gap-0.5">
-            <strong class="whitespace-nowrap text-[13px] leading-tight text-brand-ink sm:text-lg xl:text-[25px]">{{ brand.name }}</strong>
-            <small class="hidden text-sm font-semibold text-brand-steel xl:block">{{ brand.englishName }}</small>
+          <span class="grid min-w-0 flex-1 gap-1">
+            <strong class="whitespace-nowrap text-xs leading-tight text-brand-ink sm:text-lg xl:text-[25px]">{{ brand.name }}</strong>
+            <small class="whitespace-nowrap text-[9px] font-semibold leading-tight text-brand-steel sm:text-xs xl:text-sm">{{ brand.englishName }}</small>
           </span>
         </NuxtLink>
 

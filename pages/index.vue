@@ -63,8 +63,8 @@ const newsSlots = computed(() => {
       <AdRotator
         :ads="sponsors.gold"
         aria-label="黃金贊助會員輪播"
-        class="lg:col-start-2 lg:row-start-1"
-        desktop-short
+        class="lg:col-start-2 lg:row-start-1 xl:!min-h-[112px]"
+        compact
       />
 
       <LeftAdMarquee

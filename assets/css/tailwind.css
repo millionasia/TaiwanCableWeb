@@ -46,7 +46,7 @@
 }
 
 .mobile-ad-marquee-track {
-  animation: ad-scroll-left 20s linear infinite;
+  animation: ad-scroll-left var(--mobile-marquee-duration, 60s) linear infinite;
 }
 
 .mobile-ad-marquee:hover .mobile-ad-marquee-track {

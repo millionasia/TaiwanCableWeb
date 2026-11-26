@@ -22,3 +22,6 @@ dist
 /redesign-notes.md
 /assets/hero-cable-section.png
 /assets/homepage-cable-network.svg
+
+# Historical database scripts belong in the private Java repository.
+/database/migrations/
